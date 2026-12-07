@@ -1,0 +1,1 @@
+{ "name": "usage-meter", "version": "0.1.0", "description": "/limits pane: 5-hour, weekly and per-model limits with reset countdowns and pace, plus context, cost and tokens by model", "types": "./types/index.d.ts" }
